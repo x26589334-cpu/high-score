@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://high-score.co.kr/sitemap.xml
 Sitemap: https://high-score.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:7fb1bb18d4aa6123ad9834830ef7038b210d145fd7bf0c94d2f3a3149fe7bdc1:NL+/hHI9BCi+CkEzk7qTug==
